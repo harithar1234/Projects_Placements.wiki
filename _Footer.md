@@ -1,2 +1,1 @@
- For description see [click here](https://github.com/harithar1234/Projects_Placements/tree/main#readme)
-https://github.com/harithar1234/Projects_Placements/tree/main#readme
+.
