@@ -1,6 +1,6 @@
 # AI
-## [Object Detection with Voice feedback](https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback) 
-## [Chatbot](https://github.com/harithar1234/Projects_Placements/tree/main/Chatbot_food_delivery)
+### [Object Detection with Voice feedback](https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback) 
+### [Chatbot](https://github.com/harithar1234/Projects_Placements/tree/main/Chatbot_food_delivery)
 ## [Steganalysis](https://github.com/harithar1234/Projects_Placements/tree/main/Steganalysis)
 ## [Hackathons](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons)
 ## [Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
