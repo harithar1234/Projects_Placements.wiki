@@ -1,5 +1,4 @@
-## [Object Detection with Voice feedback](https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback)
-[click here]((https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback))
+## [Object Detection with Voice feedback](https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback) [click here]((https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback))
 ## [Chatbot](https://github.com/harithar1234/Projects_Placements/tree/main/Chatbot_food_delivery)
 ## [Question paper generator](https://github.com/harithar1234/Projects_Placements/tree/main/Question%20Paper%20generator%20)
 ## [Development and Management of Database](https://github.com/harithar1234/Projects_Placements/tree/main/Development%20and%20Management%20of%20Database)
