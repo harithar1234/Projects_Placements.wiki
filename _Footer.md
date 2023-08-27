@@ -1,3 +1,4 @@
+**Note: Download and see [click here](https://github.com/harithar1234/Projects_Placements/blob/main/Projects%20Placements%20Report%20Haritha.pdf)** <br>
 # **_Artificial Intelligence_**
 * ## [Object Detection with Voice feedback](https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback) 
 * ## [Chatbot](https://github.com/harithar1234/Projects_Placements/tree/main/Chatbot_food_delivery)
