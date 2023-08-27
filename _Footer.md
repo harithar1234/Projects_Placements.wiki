@@ -54,29 +54,35 @@
   <details>
     <summary>Click here for explanation</summary>
     
-    
+    * Implemented automated system for generating unique exam papers, optimizing efficiency and customization through question bank and parameter substitution techniques.
+    * Streamlined processes of question selection, paper creation, and customization, resulting in improved productivity.
   </details>
 * ## [Development and Management of Database](https://github.com/harithar1234/Projects_Placements/tree/main/Development%20and%20Management%20of%20Database)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+    * Designed a flexible and efficient relational database from scratch for a scientific research paper inquiry website with the referential integreity maintained. 
+    * Developed informative ER diagrams, efficient relational table schema and retrieved information with complex queries.
   </details>
 * ## [DSA Projects](https://github.com/harithar1234/Projects_Placements/tree/main/DSA_projects)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+   used Data structures and Algorithms to implement many real world applications:<br>
+  * RISC-V Disassembler
+  * Sorting Visualizer
+  * File Zipper
+  * Sudoku solver<br> 
   </details>
 * ## [OS Multithreading](https://github.com/harithar1234/Projects_Placements/tree/main/OS%20multithreading)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+   * The program utilizes multithreading to parallelize the task of finding perfect numbers, improving efficiency and leveraging concurrent execution. <br>
   </details>
 * ## [Digital Fabrication of Navy Ship](https://github.com/harithar1234/Projects_Placements/tree/main/Digital%20Fabrication%20of%20Navy%20Ship)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+    * Designed an 3D model of Destroyer Navy ship using computer-aided design in Solid Edge platform .<br>
   </details>
