@@ -19,31 +19,35 @@
   <details>
     <summary>Click here for explanation</summary>
     
-    
+   * Implemented each of the components of a convolutional neural network (CNN) from scratch, including backpropagation.  
+   * Using this network built an image classifier trained on MNIST dataset for digit classification and attained accuracy of 88% . 
   </details>
 * ## [Steganalysis](https://github.com/harithar1234/Projects_Placements/tree/main/Steganalysis)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+   * Implemented deep learning model for Alaska2 dataset's JPEG Image Steganalysis to detect JUNIWARD-encoded messages in JPEG images. 
+   * Using less than 20% of the data for training got an accuracy of 0.6 for trained model.<br> 
   </details>
 * ## [Hackathons](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+    * Achieved Score: 0.87337 of  Kaggle challenge named "Is the driver at fault?" .
+    * Achieved Score: 0.99828 of  Kaggle challenge named "Digit Recognizer"  .<br>
   </details>
 * ## [Analyzing Laptop Specifications](https://github.com/harithar1234/Projects_Placements/tree/main/Analyzing%20Laptop%20Specifications)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+   * A data-driven analysis of laptop specifications was conducted, uncovering valuable insights and market trends that facilitate informed decision-making for laptop purchases and market analysis. <br> 
   </details>
 * ## [Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
   <details>
     <summary>Click here for explanation</summary>
     
-    
+    * Implemented a Q-learning algorithm to train an agent to play the game of Tic-Tac-Toe against various opponents.
+    * Implemented the Monte Carlo Tree Search algorithm for playing Tic-Tac-Toe and evaluated its performance against random and safe opponents.<br>
   </details>
 # **_Computer Science and Engineering_**
 * ## [Question paper generator](https://github.com/harithar1234/Projects_Placements/tree/main/Question%20Paper%20generator%20)
