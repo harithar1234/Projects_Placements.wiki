@@ -2,6 +2,7 @@
 # **_Artificial Intelligence_**
 * ## [Object Detection with Voice feedback](https://github.com/harithar1234/Projects_Placements/tree/main/Object%20Detection%20with%20Voice%20feedback) 
 * ## [Chatbot](https://github.com/harithar1234/Projects_Placements/tree/main/Chatbot_food_delivery)
+* ## [MNIST Image Classifier](https://github.com/harithar1234/Projects_Placements/tree/main/MNIST%20Image%20Classifier)
 * ## [Steganalysis](https://github.com/harithar1234/Projects_Placements/tree/main/Steganalysis)
 * ## [Hackathons](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons)
 * ## [Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
@@ -11,3 +12,4 @@
 * ## [DSA Projects](https://github.com/harithar1234/Projects_Placements/tree/main/DSA_projects)
 * ## [Analyzing Laptop Specifications](https://github.com/harithar1234/Projects_Placements/tree/main/Analyzing%20Laptop%20Specifications)
 * ## [OS Multithreading](https://github.com/harithar1234/Projects_Placements/tree/main/OS%20multithreading)
+* ## [Digital Fabrication of Navy Ship](https://github.com/harithar1234/Projects_Placements/tree/main/Digital%20Fabrication%20of%20Navy%20Ship)
