@@ -33,9 +33,15 @@
 * ## [Hackathons](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons)
   <details>
     <summary>Click here for explanation</summary>
-    
-    * Achieved Score: 0.87337 of  Kaggle challenge named "Is the driver at fault?" .
-    * Achieved Score: 0.99828 of  Kaggle challenge named "Digit Recognizer"  .<br>
+
+   * Achieved Score: 0.87337 of  Kaggle challenge named "Is the driver at fault?" . <br>
+      The machine learning model used is a Stacking Ensemble Model, combining three base models: Random Forest, LightGBM, and XGBoost. These base 
+      models' predictions are integrated using a meta-model (LightGBM) to produce the final prediction, often enhancing predictive performance. The ML 
+      model is used to assess whether the driver involved in the accident is at fault or not based on 42 features. <br>
+   * Achieved Score: 0.99828 of  Kaggle challenge named "Digit Recognizer"  .<br>
+     Built a Convolutional Neural Network (CNN) model for digit recognition, to take an image of a handwritten single digit, and determine what that 
+     digit is. <br>
+
   </details>
 * ## [Analyzing Laptop Specifications](https://github.com/harithar1234/Projects_Placements/tree/main/Analyzing%20Laptop%20Specifications)
   <details>
