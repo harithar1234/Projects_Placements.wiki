@@ -8,7 +8,8 @@
 ## [7)Steganalysis](https://github.com/harithar1234/Projects_Placements/tree/main/Steganalysis)
 ## [8)Hackathons](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons)
 ## [9)Analyzing Laptop Specifications](https://github.com/harithar1234/Projects_Placements/tree/main/Analyzing%20Laptop%20Specifications)
-## [10)Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
-## [11)OS Multithreading](https://github.com/harithar1234/Projects_Placements/tree/main/OS%20multithreading)
-## [12)Digital Fabrication of Navy Ship](https://github.com/harithar1234/Projects_Placements/tree/main/Digital%20Fabrication%20of%20Navy%20Ship)
+## [10)Binary Classifier](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons/Is%20the%20driver%20at%20fault%3F)
+## [11)Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
+## [12)OS Multithreading](https://github.com/harithar1234/Projects_Placements/tree/main/OS%20multithreading)
+## [13)Digital Fabrication of Navy Ship](https://github.com/harithar1234/Projects_Placements/tree/main/Digital%20Fabrication%20of%20Navy%20Ship)
 
