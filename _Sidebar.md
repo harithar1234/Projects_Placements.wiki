@@ -9,5 +9,5 @@
 ## [8)Hackathons](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons)
 ## [9)Analyzing Laptop Specifications](https://github.com/harithar1234/Projects_Placements/tree/main/Analyzing%20Laptop%20Specifications)
 ## [10)Binary Classifier](https://github.com/harithar1234/Projects_Placements/tree/main/Hackathons/Is%20the%20driver%20at%20fault%3F)
-## [12)OS Multithreading](https://github.com/harithar1234/Projects_Placements/tree/main/OS%20multithreading)
+## [11)OS Multithreading](https://github.com/harithar1234/Projects_Placements/tree/main/OS%20multithreading)
 
