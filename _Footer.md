@@ -57,7 +57,7 @@
     <summary>Click here for explanation</summary>
     
     * Utilized a Stacking Ensemble Model, to combine three base models: Random Forest, LightGBM, and XGBoost. <br>
-    * Integrated predictions from base models using a meta-model (LightGBM) to develop a binary classifer model to determine whether 
+    * Integrated predictions from base models using a meta-model (LightGBM) to develop a binary classifier model to determine whether 
       the driver was at fault in the accident.The model accuracy was 87 percent. <br>
   </details>
 * ## [Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
