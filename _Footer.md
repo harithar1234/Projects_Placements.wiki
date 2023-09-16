@@ -60,13 +60,6 @@
     * Integrated predictions from base models using a meta-model (LightGBM) to develop a binary classifier model to determine whether 
       the driver was at fault in the accident.The model accuracy was 87 percent. <br>
   </details>
-* ## [Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
-  <details>
-    <summary>Click here for explanation</summary>
-    
-    * Implemented a Q-learning algorithm to train an agent to play the game of Tic-Tac-Toe against various opponents.
-    * Implemented the Monte Carlo Tree Search algorithm for playing Tic-Tac-Toe and evaluated its performance against random and safe opponents.<br>
-  </details>
 # **_Computer Science and Engineering_**
 * ## [Question paper generator](https://github.com/harithar1234/Projects_Placements/tree/main/Question%20Paper%20generator%20)
   <details>
@@ -101,9 +94,4 @@
    * Utilized multithreading to parallelize the task of finding perfect numbers within a specified range, improving efficiency, reducing processing time 
       and leveraging concurrent execution ,demonstrating efficient CPU utilization. <br>
   </details>
-* ## [Digital Fabrication of Navy Ship](https://github.com/harithar1234/Projects_Placements/tree/main/Digital%20Fabrication%20of%20Navy%20Ship)
-  <details>
-    <summary>Click here for explanation</summary>
-    
-    * Designed an 3D model of Destroyer Navy ship using computer-aided design in Solid Edge platform .<br>
-  </details>
+
