@@ -47,7 +47,10 @@
   <details>
     <summary>Click here for explanation</summary>
     
-   * A data-driven analysis of laptop specifications was conducted, uncovering valuable insights and market trends that facilitate informed decision-making for laptop purchases and market analysis. <br> 
+   * A data-driven analysis of laptop specifications was conducted, uncovering valuable insights and market trends that facilitate informed 
+     decision-making for laptop purchases and market analysis ,applying statistical methods and data visualization , showcasing advanced data analytics 
+     skills.
+
   </details>
 * ## [Tic Tac Toe](https://github.com/harithar1234/Projects_Placements/tree/main/Tic%20Tac%20Toe%20)
   <details>
