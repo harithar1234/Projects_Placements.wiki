@@ -67,6 +67,8 @@
     
     * Implemented automated system for generating unique exam papers, optimizing efficiency and customization through question bank and parameter substitution techniques.
     * Streamlined processes of question selection, paper creation, and customization, resulting in improved productivity.
+    * Developed a Python-based automated exam generation system that compiles parameterized LaTeX templates into unique question papers and answer keys.
+    * Used randomized selection, parameter substitution, shuffling algorithms, and JSON-based tracking to enhance efficiency and scalability.
   </details>
 * ## [Development and Management of Database](https://github.com/harithar1234/Projects_Placements/tree/main/Development%20and%20Management%20of%20Database)
   <details>
