@@ -99,4 +99,11 @@
    * Utilized multithreading to parallelize the task of finding perfect numbers within a specified range, improving efficiency, reducing processing time 
       and leveraging concurrent execution ,demonstrating efficient CPU utilization. <br>
   </details>
+* ## [CUDA-Accelerated Kronecker Product Computation](https://github.com/harithar1234/Projects_Placements/tree/main/CUDA-Accelerated%20Kronecker%20Product%20Computation)
+  <details>
+    <summary>Click here for explanation</summary>
+    
+   * Implemented three optimized CUDA kernels (per-row, per-column, and per-element) for parallel computation of matrix Kronecker product (C = A ⊗ Bᵀ), leveraging 1D and 2D thread-block parallelism and efficient global memory access patterns to achieve up to 50× performance improvement over CPU implementations on 1024×1024 matrices. <br>
+  </details>
+
 
