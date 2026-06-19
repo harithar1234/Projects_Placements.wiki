@@ -60,16 +60,14 @@
     * Integrated predictions from base models using a meta-model (LightGBM) to develop a binary classifier model to determine whether 
       the driver was at fault in the accident.The model accuracy was 87 percent. <br>
   </details>
-* ## [Seq2Seq Transformer](https://github.com/harithar1234/Projects_Placements/tree/main/Transformers-Attention_is_all_you_need)
-  <details>
-    <summary>Click here for explanation</summary>
-    * Implemented the complete encoder–decoder Transformer architecture (∼75M parameters) in PyTorch from scratch, based on “Attention Is All You Need”,         with sinusoidal positional encoding, scaled dot-product attention, multi-head self/cross-attention, position-wise feed-forward networks, residual connections, LayerNorm, and padding & causal masks.
-    * Trained on the Hugging Face OPUS Books English–Italian translation dataset (∼32K pairs) using custom WordLevel tokenizers, Adam optimizer, and          label-smoothed cross-entropy loss on a Tesla V100 GPU.
-    * Developed greedy autoregressive decoding for inference, evaluated with BLEU/WER/CER on validation samples, and visualized multi-head attention maps for interpretability.
-    * Utilized a Stacking Ensemble Model, to combine three base models: Random Forest, LightGBM, and XGBoost. <br>
-    * Integrated predictions from base models using a meta-model (LightGBM) to develop a binary classifier model to determine whether 
-      the driver was at fault in the accident.The model accuracy was 87 percent. <br>
-  </details>
+## [Seq2Seq Transformer](https://github.com/harithar1234/Projects_Placements/tree/main/Transformers-Attention_is_all_you_need) 
+<details> 
+<summary>Click here for explanation</summary> 
+
+* Implemented the complete encoder–decoder Transformer architecture (∼75M parameters) in PyTorch from scratch, based on “Attention Is All You Need”, with sinusoidal positional encoding, scaled dot-product attention, multi-head self/cross-attention, position-wise feed-forward networks, residual connections, LayerNorm, and padding & causal masks. 
+* Trained on the Hugging Face OPUS Books English–Italian translation dataset (∼32K pairs) using custom WordLevel tokenizers, Adam optimizer, and label-smoothed cross-entropy loss on a Tesla V100 GPU. 
+* Developed greedy autoregressive decoding for inference, evaluated with BLEU/WER/CER on validation samples, and visualized multi-head attention maps for interpretability. 
+</details>
 
 # **_Computer Science and Engineering_**
 * ## [Question paper generator](https://github.com/harithar1234/Projects_Placements/tree/main/Question%20Paper%20generator%20)
