@@ -60,7 +60,7 @@
     * Integrated predictions from base models using a meta-model (LightGBM) to develop a binary classifier model to determine whether 
       the driver was at fault in the accident.The model accuracy was 87 percent. <br>
   </details>
-## [Seq2Seq Transformer](https://github.com/harithar1234/Projects_Placements/tree/main/Transformers-Attention_is_all_you_need) 
+* ## [Seq2Seq Transformer](https://github.com/harithar1234/Projects_Placements/tree/main/Transformers-Attention_is_all_you_need) 
 <details> 
 <summary>Click here for explanation</summary> 
 
